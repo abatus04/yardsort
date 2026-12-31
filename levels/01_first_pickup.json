@@ -1,0 +1,16 @@
+{
+  "name": "First Pickup",
+  "description": "One container, one stack. Just retrieve it.",
+  "stack_count": 3,
+  "capacity": 3,
+  "targets": [
+    "A"
+  ],
+  "stacks": [
+    [
+      "A"
+    ],
+    [],
+    []
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Six Stack Shuffle",
+  "description": "Fourteen containers, six stacks, four free slots.",
+  "stack_count": 6,
+  "capacity": 3,
+  "targets": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "stacks": [
+    [
+      "A",
+      "M",
+      "N"
+    ],
+    [
+      "B",
+      "L"
+    ],
+    [
+      "C",
+      "K"
+    ],
+    [
+      "D",
+      "J"
+    ],
+    [
+      "E",
+      "I"
+    ],
+    [
+      "F",
+      "H",
+      "G"
+    ]
+  ]
+}

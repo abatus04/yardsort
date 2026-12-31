@@ -1,0 +1,43 @@
+{
+  "name": "Reverse Convoy",
+  "description": "Twelve containers in tight four-high stacks, wanted bottom-first - the\nopposite of how a crane naturally unstacks them.",
+  "stack_count": 6,
+  "capacity": 4,
+  "targets": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L"
+  ],
+  "stacks": [
+    [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    [
+      "E",
+      "F",
+      "G",
+      "H"
+    ],
+    [
+      "I",
+      "J",
+      "K",
+      "L"
+    ],
+    [],
+    [],
+    []
+  ]
+}

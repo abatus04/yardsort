@@ -1,0 +1,35 @@
+{
+  "name": "Cross Traffic",
+  "description": "Later-required containers sit on top of earlier-required ones, across stacks.",
+  "stack_count": 5,
+  "capacity": 3,
+  "targets": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "stacks": [
+    [
+      "E",
+      "A"
+    ],
+    [
+      "F",
+      "B"
+    ],
+    [
+      "G",
+      "C"
+    ],
+    [
+      "H",
+      "D"
+    ],
+    []
+  ]
+}

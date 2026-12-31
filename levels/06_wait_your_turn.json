@@ -1,0 +1,18 @@
+{
+  "name": "Wait Your Turn",
+  "description": "B must come out before A, but B isn't due until after A.",
+  "stack_count": 3,
+  "capacity": 3,
+  "targets": [
+    "A",
+    "B"
+  ],
+  "stacks": [
+    [
+      "A",
+      "B"
+    ],
+    [],
+    []
+  ]
+}

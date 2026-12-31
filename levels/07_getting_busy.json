@@ -1,0 +1,26 @@
+{
+  "name": "Getting Busy",
+  "description": "Four stacks, three pickups, mostly direct - watch stack 0.",
+  "stack_count": 4,
+  "capacity": 3,
+  "targets": [
+    "A",
+    "D",
+    "F"
+  ],
+  "stacks": [
+    [
+      "A",
+      "B",
+      "C"
+    ],
+    [
+      "D",
+      "E"
+    ],
+    [
+      "F"
+    ],
+    []
+  ]
+}

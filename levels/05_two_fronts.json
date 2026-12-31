@@ -1,0 +1,21 @@
+{
+  "name": "Two Fronts",
+  "description": "Two independent pickups, one blocker each.",
+  "stack_count": 3,
+  "capacity": 3,
+  "targets": [
+    "A",
+    "C"
+  ],
+  "stacks": [
+    [
+      "A",
+      "B"
+    ],
+    [
+      "C",
+      "D"
+    ],
+    []
+  ]
+}
