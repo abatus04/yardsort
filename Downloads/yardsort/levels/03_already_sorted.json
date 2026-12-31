@@ -1,0 +1,8 @@
+{
+  "name": "Already Sorted",
+  "description": "Both targets are already on top - no relocation needed.",
+  "stack_count": 3,
+  "capacity": 3,
+  "targets": ["B", "A"],
+  "stacks": [["A", "B"], ["C"], []]
+}

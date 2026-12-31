@@ -1,0 +1,8 @@
+{
+  "name": "One In The Way",
+  "description": "B is sitting on top of A. Move it, then retrieve A.",
+  "stack_count": 3,
+  "capacity": 3,
+  "targets": ["A"],
+  "stacks": [["A", "B"], [], []]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Tight Yard",
+  "description": "Only two free slots in the whole yard. Every relocation counts.",
+  "stack_count": 4,
+  "capacity": 2,
+  "targets": ["A", "C", "E"],
+  "stacks": [["A", "B"], ["C", "D"], ["E", "F"], []]
+}
